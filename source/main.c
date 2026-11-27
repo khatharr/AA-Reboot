@@ -62,9 +62,12 @@ int main(int argc, char **argv)
     } else {
         FILE *f = fopen("sdmc:/hekate.bin", "rb");
         if (f == NULL) {
+            f = fopen("sdmc:/bootloader/update.bin", "rb");
+        }
+        if (f == NULL) {
         
             consoleInit(NULL);
-            printf("Failed to open hekate.bin!\n");
+            printf("Failed to open hekate.bin or bootloader/update.bin!\n");
             can_reboot = false;
         } else {
             fread(g_reboot_payload, 1, sizeof(g_reboot_payload), f);
