@@ -40,9 +40,9 @@ include $(DEVKITPRO)/libnx/switch_rules
 
 APP_TITLE   := 	AA-Reboot
 APP_AUTHOR  := 	ThatFinn
-APP_VERSION := 	1.0
+APP_VERSION := 	1.2
 ICON 		:=	source/Icon.jpg
-TARGET		:=	$(notdir $(CURDIR))
+TARGET		:=	AA-Reboot
 BUILD		:=	build
 SOURCES		:=	source
 DATA		:=	data
